@@ -1,8 +1,8 @@
 class Dutis < Formula
   desc "Manage default applications for file extensions on macOS"
   homepage "https://github.com/tsonglew/dutis"
-  url "https://github.com/tsonglew/dutis/releases/download/v2.24.0/dutis-v2.24.0-macos-universal.tar.gz"
-  sha256 "f7f95d897a82f57f201b58c955df8bee1fdcb027044e63c7adfc4727845d6cf5"
+  url "https://github.com/tsonglew/dutis/releases/download/v2.24.1/dutis-v2.24.1-macos-universal.tar.gz"
+  sha256 "ed97bd583fbaa0ba2ca993c32750f5547f87161d374725ec0c9d92964814f10e"
   license "MIT"
 
   depends_on "duti"
